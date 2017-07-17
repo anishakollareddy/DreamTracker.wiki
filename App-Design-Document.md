@@ -64,7 +64,8 @@ _planing your app_
 
 #### Week 2
 _finishing a usable build_
-* Day 1: Pull the alarm system and CoreData system together. Day 2: Set up the dream tracking list (like notes) and organizing system using Coredata. Day 2: Search bar that looks through content within all dreams, alphabetical/date organization. Day 3: share feature, icons, fonts, colors, UI. Day 4,5: Polishing/getting ready for the app store. If I have extra time, implement dream rating, sleep tracking with statistics, and calendar view for a wholistic representation of dreams.
+* Day 1: Pull the alarm system and CoreData system together. 
+* Day 2: Set up the dream tracking list (like notes) and organizing system using Coredata. Search bar that looks through content within all dreams, alphabetical/date organization. Day 3: share feature, icons, fonts, colors, UI. Day 4,5: Polishing/getting ready for the app store. If I have extra time, implement dream rating, sleep tracking with statistics, and calendar view for a wholistic representation of dreams.
 
 #### Week 3, 4, 5, 6 
 * Work on group app.
