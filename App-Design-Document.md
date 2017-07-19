@@ -66,9 +66,16 @@ _planing your app_
 _finishing a usable build_
 * Day 1: Pull the alarm system and CoreData system together. 
 * Day 2: Set up the dream tracking list (like notes) and organizing system using CoreData, figure out dataType bug
-* Day 3: Morning: BobaBeacon (3 hours); Afternoon/at home: finish up CoreData for DreamView using MakeschoolNotes (Dream data type)(2 hours), set up AlarmTableView (add button to datePickerView, saved as label in the alarm table view)(1 hour)
-* Day 4: finish setting up alarm (2 hours), maybe add features like repeat, set up alert using SCL alert view that takes text creates a Dream note in the DreamTableView and adds content and Alarm date to Dream object (3 hours)
-* Day 5: finish up alerts (2 hour) and saving to Dream object, icons, fonts, colors, UI (3 hours)
+* Day 3: 
+   * Morning: BobaBeacon (3 hours)
+   * Afternoon/at home: finish up CoreData for DreamView using MakeschoolNotes (Dream data type)(2 hours)
+   * set up AlarmTableView (add button to datePickerView, saved as label in the alarm table view)(1 hour)
+* Day 4: 
+   * finish setting up alarm (2 hours), maybe add features like repeat
+   * set up alert using SCL alert view that takes text creates a Dream note in the DreamTableView and adds content and Alarm date to Dream object (3 hours)
+* Day 5: 
+   * finish up alerts (2 hour) and saving to Dream object
+   * icons, fonts, colors, UI (3 hours)
 
 #### Week 3, 4, 5, 6 
 * Work on group app.
